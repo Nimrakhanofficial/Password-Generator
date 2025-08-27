@@ -1,0 +1,73 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Body styling */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffe29f, #fbc2eb, #f6d365); 
+  /* Soft pastel orange-yellow with a hint of peach */
+}
+
+/* Box container */
+.box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  width: 300px;
+}
+
+/* Heading */
+.box h2 {
+  margin-bottom: 20px;
+  color: #444;
+}
+
+/* Inputs */
+.box input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+  text-align: center;
+  background: #fafafa;
+}
+
+.box input:focus {
+  border-color: #f6ad55; /* light orange */
+}
+
+
+/* Buttons */
+.box button {
+  margin: 8px 5px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  color: white;
+}
+
+/* Generate Button - dark orange */
+.box button:first-of-type {
+  background: linear-gradient(135deg, #e67e22, #d35400);
+}
+
+/* Copy Button - dark golden */
+.box button:last-of-type {
+  background: linear-gradient(135deg, #f39c12, #b9770e);
+}
